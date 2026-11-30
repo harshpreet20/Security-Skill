@@ -1,0 +1,18 @@
+{
+  "name": "security-skill",
+  "description": "Security audit and secure-coding guard for AI-assisted and vibe-coded apps.",
+  "owner": {
+    "name": "Harshpreet Singh Bhasin",
+    "url": "https://github.com/harshpreet20"
+  },
+  "plugins": [
+    {
+      "name": "security-guidance",
+      "source": "./",
+      "description": "Scans code, project settings, AI tool configs, plugins, dependencies, CI/CD, BaaS rules and live sites for vulnerabilities with evidence-backed findings.",
+      "version": "1.0.0",
+      "category": "security",
+      "tags": ["security", "audit", "appsec", "supabase", "firebase", "nextjs", "owasp", "llm-security"]
+    }
+  ]
+}
