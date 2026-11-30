@@ -1,0 +1,13 @@
+{
+  "name": "security-guidance",
+  "version": "1.0.0",
+  "description": "Security audit and secure-coding guard for AI-assisted and vibe-coded apps. Evidence-backed findings, layered scanner + reasoning pipeline, honest coverage reporting.",
+  "author": {
+    "name": "Harshpreet Singh Bhasin",
+    "url": "https://github.com/harshpreet20"
+  },
+  "homepage": "https://github.com/harshpreet20/Security-Skill",
+  "repository": "https://github.com/harshpreet20/Security-Skill",
+  "license": "MIT",
+  "keywords": ["security", "audit", "secure-coding", "vibe-coding", "supabase", "firebase", "owasp", "llm-security"]
+}
